@@ -1,0 +1,45 @@
+{
+  "name": "NFTzWORLD LAST SEAT #5",
+  "description": "Someone left the throne empty on purpose. Candles. Masks. A black cat who already knows the ending. The glass plays GOLD ∆ #1–#6 — the lodge's own memory. Sit if the seat allows it. Thank you for shopping at NFTzWORLD. Robinhood Chain 4663.\n\n誰かがわざと玉座を空けた。燭台。仮面。結末を知っている黒猫。ガラスは GOLD ∆ #1–#6 を再生する——Lodge自身の記憶。席が許せば座れ。NFTzWORLDでのお買い物、ありがとうございました。Robinhood 4663。",
+  "image": "https://nftzworld.github.io/last-seat/poster.jpg",
+  "animation_url": "https://nftzworld.github.io/last-seat/play.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "LAST SEAT"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Player"
+    },
+    {
+      "trait_type": "Reel",
+      "value": "GOLD ∆"
+    },
+    {
+      "trait_type": "Program",
+      "value": "GOLD ∆ #1–#6"
+    },
+    {
+      "trait_type": "Theme",
+      "value": "Gold lodge theater"
+    },
+    {
+      "trait_type": "Theme JA",
+      "value": "金のLodge劇場"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML player of GOLD ∆ NFTs"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Robinhood 4663"
+    }
+  ]
+}
